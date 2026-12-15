@@ -1,0 +1,12 @@
+{
+  "bundle": {
+    "resources": {
+      "target/release/litematic_thumbnailer.dll": "litematic_thumbnailer.dll"
+    },
+    "windows": {
+      "nsis": {
+        "installerHooks": "../packaging/windows/installer-hooks.nsh"
+      }
+    }
+  }
+}

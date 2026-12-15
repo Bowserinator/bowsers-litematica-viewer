@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Litematic Viewer
+Comment=Inspect Minecraft .litematic, .schem, .schematic, .nbt, and .mcstructure files in 3D
+Exec=litematic-viewer %F
+Icon=io.github.litematicviewer
+Terminal=false
+Categories=Utility;Graphics;3DGraphics;
+MimeType=application/x-minecraft-litematic;application/x-minecraft-schem;application/x-minecraft-schematic;application/x-minecraft-structure-nbt;application/x-minecraft-mcstructure;
+StartupNotify=true
