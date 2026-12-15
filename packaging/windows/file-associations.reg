@@ -1,0 +1,39 @@
+Windows Registry Editor Version 5.00
+
+; Opt-in per-user file associations for Litematic Viewer (respects Windows Default Apps UI).
+; Replace C:\\Program Files\\Litematic Viewer\\litematic-viewer.exe if installed elsewhere.
+
+[HKEY_CURRENT_USER\Software\Classes\LitematicViewer.Schematic]
+@="Minecraft Schematic File"
+
+[HKEY_CURRENT_USER\Software\Classes\LitematicViewer.Schematic\shell\open\command]
+@="\"C:\\Program Files\\Litematic Viewer\\litematic-viewer.exe\" \"%1\""
+
+[HKEY_CURRENT_USER\Software\Classes\.litematic\OpenWithProgids]
+"LitematicViewer.Schematic"=""
+
+[HKEY_CURRENT_USER\Software\Classes\.schem\OpenWithProgids]
+"LitematicViewer.Schematic"=""
+
+[HKEY_CURRENT_USER\Software\Classes\.schematic\OpenWithProgids]
+"LitematicViewer.Schematic"=""
+
+[HKEY_CURRENT_USER\Software\Classes\.nbt\OpenWithProgids]
+"LitematicViewer.Schematic"=""
+
+[HKEY_CURRENT_USER\Software\Classes\.mcstructure\OpenWithProgids]
+"LitematicViewer.Schematic"=""
+
+[HKEY_CURRENT_USER\Software\RegisteredApplications]
+"LitematicViewer"="Software\\LitematicViewer\\Capabilities"
+
+[HKEY_CURRENT_USER\Software\LitematicViewer\Capabilities]
+"ApplicationName"="Litematic Viewer"
+"ApplicationDescription"="Cross-platform Minecraft schematic and structure viewer"
+
+[HKEY_CURRENT_USER\Software\LitematicViewer\Capabilities\FileAssociations]
+".litematic"="LitematicViewer.Schematic"
+".schem"="LitematicViewer.Schematic"
+".schematic"="LitematicViewer.Schematic"
+".nbt"="LitematicViewer.Schematic"
+".mcstructure"="LitematicViewer.Schematic"

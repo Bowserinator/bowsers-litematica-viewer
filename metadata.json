@@ -1,0 +1,6 @@
+{
+  "name": "Litematic Viewer",
+  "description": "Cross-platform Minecraft schematic and structure viewer for .litematic, .schem, .schematic, .nbt, and .mcstructure files with Three.js greedy meshing, layer slicing, search DSL, and material lists.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

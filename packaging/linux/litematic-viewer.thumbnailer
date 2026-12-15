@@ -1,0 +1,4 @@
+[Thumbnailer Entry]
+TryExec=litematic-viewer
+Exec=litematic-viewer --thumbnail %i %o %s
+MimeType=application/x-minecraft-litematic;application/x-minecraft-schem;application/x-minecraft-schematic;application/x-minecraft-mcstructure;
